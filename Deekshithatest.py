@@ -31,7 +31,7 @@ vowels("madhu")
 string="madhu"        
 print(string.upper())
 #18/09/2026
-defparameter(sen):
+def parameter(sen):
     for i in sen:
         if i=="an" or i=="the" or i=="my":
             i="_"
